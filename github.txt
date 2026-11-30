@@ -1,0 +1,119 @@
+ivabandic@IdeaPadSlim5:~/Desktop/WebShop$ git init
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint: 
+hint: 	git config --global init.defaultBranch <name>
+hint: 
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint: 
+hint: 	git branch -m <name>
+Initialized empty Git repository in /home/ivabandic/Desktop/WebShop/.git/
+ivabandic@IdeaPadSlim5:~/Desktop/WebShop$  gh auth login
+? What account do you want to log into? GitHub.com
+? What is your preferred protocol for Git operations on this host? HTTPS
+? How would you like to authenticate GitHub CLI? Login with a web browser
+
+! First copy your one-time code: F4B3-9782
+Press Enter to open github.com in your browser... 
+
+^C
+ivabandic@IdeaPadSlim5:~/Desktop/WebShop$  gh auth login
+? What account do you want to log into? GitHub.com
+? What is your preferred protocol for Git operations on this host? HTTPS
+? How would you like to authenticate GitHub CLI? Login with a web browser
+
+! First copy your one-time code: B656-96B2
+Press Enter to open github.com in your browser... 
+✓ Authentication complete.
+- gh config set -h github.com git_protocol https
+✓ Configured git protocol
+✓ Logged in as IvaBandic
+! You were already logged in to this account
+ivabandic@IdeaPadSlim5:~/Desktop/WebShop$ git add README.txt
+ivabandic@IdeaPadSlim5:~/Desktop/WebShop$ git add index.html
+ivabandic@IdeaPadSlim5:~/Desktop/WebShop$ git commit -m "pocetna verzija"
+[master (root-commit) af4aa4c] pocetna verzija
+ 2 files changed, 2 insertions(+)
+ create mode 100644 README.txt
+ create mode 100644 index.html
+ivabandic@IdeaPadSlim5:~/Desktop/WebShop$ remote add origin https://github.com/IvaBandic/WebShop.git
+remote: naredba nije pronađena
+ivabandic@IdeaPadSlim5:~/Desktop/WebShop$ git remote add origin https://github.com/IvaBandic/WebShop.git
+ivabandic@IdeaPadSlim5:~/Desktop/WebShop$ git branch branch -M main
+fatal: no branch named 'branch'
+ivabandic@IdeaPadSlim5:~/Desktop/WebShop$ git branch -M main
+ivabandic@IdeaPadSlim5:~/Desktop/WebShop$ git push -u origin main
+Pobrojavanje objekata: 3, završeno.
+Prebrojavanje objekata: 100% (3/3), završeno.
+Delta sažimanje upoterebom 16 cpu jezgri
+Sažimanje objekata: 100% (2/2), završeno.
+Zapisivanje objekata: 100% (3/3), 233 bytes | 233.00 KiB/s, završeno.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
+To https://github.com/IvaBandic/WebShop.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+ivabandic@IdeaPadSlim5:~/Desktop/WebShop$ git commit -m "uhhuh"
+On branch main
+Vaš ogranak je jednak kao 'origin/main' ogranku.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   README.txt
+	modified:   index.html
+
+no changes added to commit (use "git add" and/or "git commit -a")
+ivabandic@IdeaPadSlim5:~/Desktop/WebShop$ git add README.txt
+ivabandic@IdeaPadSlim5:~/Desktop/WebShop$ git add index.html
+ivabandic@IdeaPadSlim5:~/Desktop/WebShop$ git restore index.html
+ivabandic@IdeaPadSlim5:~/Desktop/WebShop$ git remove README.txt
+git: 'remove' is not a git command. See 'git --help'.
+
+The most similar command is
+	remote
+ivabandic@IdeaPadSlim5:~/Desktop/WebShop$ git commit -m "staging is when you plus"
+[main eafaf81] staging is when you plus
+ 2 files changed, 12 insertions(+), 2 deletions(-)
+ivabandic@IdeaPadSlim5:~/Desktop/WebShop$ git push -u origin main
+Pobrojavanje objekata: 7, završeno.
+Prebrojavanje objekata: 100% (6/6), završeno.
+Delta sažimanje upoterebom 16 cpu jezgri
+Sažimanje objekata: 100% (3/3), završeno.
+Zapisivanje objekata: 100% (4/4), 464 bytes | 464.00 KiB/s, završeno.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0
+To https://github.com/IvaBandic/WebShop.git
+   af4aa4c..eafaf81  main -> main
+branch 'main' set up to track 'origin/main'.
+ivabandic@IdeaPadSlim5:~/Desktop/WebShop$ git pull origin main
+remote: Enumerating objects: 5, done.
+remote: Counting objects: 100% (5/5), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (3/3), 941 bytes | 470.00 KiB/s, završeno.
+From https://github.com/IvaBandic/WebShop
+ * branch            main       -> FETCH_HEAD
+   eafaf81..4979996  main       -> origin/main
+Updating eafaf81..4979996
+Fast-forward
+ README.txt | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ivabandic@IdeaPadSlim5:~/Desktop/WebShop$ git add README.txt
+ivabandic@IdeaPadSlim5:~/Desktop/WebShop$ git commit -m "y"
+[main f154377] y
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ivabandic@IdeaPadSlim5:~/Desktop/WebShop$ git push -u origin main
+Pobrojavanje objekata: 5, završeno.
+Prebrojavanje objekata: 100% (5/5), završeno.
+Delta sažimanje upoterebom 16 cpu jezgri
+Sažimanje objekata: 100% (2/2), završeno.
+Zapisivanje objekata: 100% (3/3), 289 bytes | 289.00 KiB/s, završeno.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
+To https://github.com/IvaBandic/WebShop.git
+   4979996..f154377  main -> main
+branch 'main' set up to track 'origin/main'.
+ivabandic@IdeaPadSlim5:~/Desktop/WebShop$ git restore
+fatal: you must specify path(s) to restore
+ivabandic@IdeaPadSlim5:~/Desktop/WebShop$ 
+
